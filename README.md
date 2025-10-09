@@ -1,3 +1,15 @@
+# 💫 About Me
+<br>Hey there! I'm Dhruvi Patel, a passionate and curious developer who loves building real-world solutions through code. I’m currently pursuing my degree in **Information Technology** and exploring areas like **Full-Stack Development, Android Apps, Database Systems, and Machine Learning**.<br>
+🌱 **Current Focus:**<br>
+Building meaningful projects in **Java, Android, Spring Boot, and Machine Learning**. I’m also experimenting with frontend tools like **React.js**, and implementing **Object Detection using YOLOv8**.<br>
+🔧 **Tech Stack I Love:**<br>
+Java, Android Studio, Spring Boot, React.js, MySQL, Firebase, SQLite, Git/GitHub, Machine Learning, YOLOv8<br><br>
+💡 I believe in **learning by doing**, and I’m always up for collaborating on exciting **open-source or personal projects**!<br><br>
+
+## 🌐 Socials
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhruvi-patel-5a6555251) 
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dhruviptl265@gmail.com)
+
 # 💻 Tech Stack
 Explore the technologies I work with for building real-world projects:
 
