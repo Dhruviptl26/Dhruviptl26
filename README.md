@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Dhruvi Patel 👋
+<img src="./Elegant%20Data%20Science%20Profile%20Banner.png" width="100%" alt="Dhruvi Patel"/>
 
-### Data Science • Machine Learning • Computer Vision
+<br><br>
 
 M.Tech CSE (Data Science) at Nirma University  
 Former Research Intern at Space Applications Centre, ISRO
