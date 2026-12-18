@@ -2,8 +2,9 @@
 
 <img src="./Elegant%20Data%20Science%20Profile%20Banner.png" width="100%" alt="Dhruvi Patel"/>
 
-**M.Tech CSE (Data Science) at Nirma University  
-**Former Research Intern at Space Applications Centre, ISRO
+<b>M.Tech CSE (Data Science)</b> at Nirma University
+<br>
+<b>Former Research Intern</b> at Space Applications Centre, ISRO
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhruvipatel265)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhruviptl26)
