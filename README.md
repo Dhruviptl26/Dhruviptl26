@@ -33,23 +33,17 @@ new possibilities through technology.
 
 ## Journey So Far
 
-- 🎓 Pursuing M.Tech in Computer Science and Engineering
-  (Data Science) at Nirma University.
-- 📄 Co-authored and presented a research paper at CICON 2026,
-  Karnavati University.
-- 🎓 Completed B.Tech in Information Technology from
-  Dharmsinh Desai University.
-- 🛰️ Completed a four-month research internship at
-  Space Applications Centre, ISRO.
+- 🎓 Pursuing **M.Tech in Computer Science and Engineering (Data Science)** at **Nirma University**.
+- 📄 Co-authored and presented a research paper at **CICON 2026**, Karnavati University.
+- 🎓 Completed **B.Tech in Information Technology** from **Dharmsinh Desai University**.
+- 🛰️ Completed a four-month research internship at **Space Applications Centre, ISRO**.
 
 ---
 
 ## Currently Exploring
 
-- Deep Learning and Computer Vision
-- Graph Neural Networks
-- Data Science Systems and Scalable ML Applications
-- Data Structures and Algorithms
+`Deep Learning` `Computer Vision` `Graph Neural Networks`
+`Data Science Systems` `Scalable ML Applications` `DSA`
 
 ---
 
@@ -57,116 +51,74 @@ new possibilities through technology.
 
 ### Space Applications Centre (SAC), ISRO
 
-**Research Intern | December 2025 – March 2026**
+**Research Intern | Dec 2025 – Mar 2026**
 
 **Sea Surface Current Retrieval from Satellite Imagery**
 
-Worked on estimating ocean surface currents using geostationary
-satellite imagery and computer vision techniques.
+Investigated the use of computer vision techniques to estimate
+ocean surface currents from Himawari-8 satellite imagery.
+Developed a processing pipeline incorporating cloud masking,
+temporal compositing and Farnebäck optical flow, followed by
+validation against ISRO reference data.
 
-- Processed Himawari-8 thermal infrared satellite imagery.
-- Implemented cloud masking and temporal compositing.
-- Applied Farnebäck optical flow for surface current estimation.
-- Validated estimated currents against reference observations.
-
-`Python` `OpenCV` `NumPy` `SciPy` `netCDF4` `Matplotlib`
+`Python` `OpenCV` `NumPy` `SciPy` `netCDF4`
 
 ---
 
-## 🚀 Featured Projects
+## Technical Skills
 
-### 🎨 Draw2Development
+#### Programming Languages
 
-An AI-powered application that converts hand-drawn UI sketches
-into front-end code using computer vision and generative AI.
+![Languages](https://skillicons.dev/icons?i=python,cpp,java,js&theme=light)
 
-- Integrated YOLOv8 for UI component detection.
-- Developed the backend pipeline for Gemini-based code generation.
-- Achieved 85.22% mAP@0.5 for component detection.
-- Co-authored and presented our research at CICON 2026.
+#### Machine Learning & Data Science
 
-`Python` `YOLOv8` `FastAPI` `Gemini API` `React`
-
-[View Repository](https://github.com/Dhruviptl26/D2D)
-
----
-
-### ⚡ Enzera
-
-An explainable machine learning system for electricity theft
-detection using customer consumption patterns.
-
-- Analysed electricity consumption data for 42,372 customers.
-- Used XGBoost and SHAP for interpretable predictions.
-- Achieved a ROC-AUC of 0.798.
-- The highest-risk 10% of customers accounted for 43.5% of theft cases.
-
-`Python` `XGBoost` `SHAP` `Streamlit` `FastAPI` `Docker`
-
-[Live Demo](https://enzera.streamlit.app) |
-[View Repository](https://github.com/sshah711/enzera)
-
----
-
-### 📊 Graph-Based Data Reduction for Text Classification
-
-Explored graph-based sampling techniques to reduce training
-data requirements for sentiment classification.
-
-- Constructed a similarity graph of 20,000 Amazon reviews.
-- Compared graph-based sampling, degree centrality and random sampling.
-- Reduced training data by 50% with a 1.2 percentage-point
-  decrease in accuracy.
-
-`Apache Spark` `PyTorch Geometric` `GCN` `K-Means` `TF-IDF`
-
----
-
-## 💻 Technical Skills
-
-### Programming Languages
-
-[![Languages](https://skillicons.dev/icons?i=python,cpp,java,js)](https://skillicons.dev)
-
-### Machine Learning & Computer Vision
-
-[![ML](https://skillicons.dev/icons?i=pytorch,sklearn,opencv)](https://skillicons.dev)
-
-### Frameworks & Development
-
-[![Frameworks](https://skillicons.dev/icons?i=fastapi,flask,spring,react)](https://skillicons.dev)
-
-### Databases
-
-[![Databases](https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite)](https://skillicons.dev)
-
-### Tools & Platforms
-
-[![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea)](https://skillicons.dev)
-
-### Data Science Libraries
+![ML](https://skillicons.dev/icons?i=pytorch,sklearn,opencv&theme=light)
 
 `NumPy` `Pandas` `SciPy` `Matplotlib` `XGBoost` `SHAP`
-`Statsmodels` `Apache Spark`
+`YOLOv8` `Statsmodels` `Apache Spark`
+
+#### Frameworks & Development
+
+![Frameworks](https://skillicons.dev/icons?i=fastapi,flask,spring,react&theme=light)
+
+#### Databases
+
+![Databases](https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&theme=light)
+#### Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea&theme=light" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" width="48" height="48" alt="Canva" />
+</p>
 
 ---
 
-## 📄 Research & Certifications
 
-- **CICON 2026** — Research Paper Presentation, Karnavati University
-- **AWS Academy** — Machine Learning Foundations
-- **AWS Academy** — Cloud Foundations
-- **Google Cloud & Hack2Skill** — Gen AI Academy
+## Certifications & Achievements
+
+| Certification / Achievement | Organisation | Year |
+|:---|:---|:---:|
+| Research Paper Presentation — CICON | Karnavati University | 2026 |
+| [Machine Learning Foundations ↗](https://www.credly.com/go/OZGJs0Ok) | AWS Academy | 2025 |
+| Cloud Foundations | AWS Academy | 2025 |
+| Gen AI Academy | Google Cloud & Hack2skill | 2025 |
+
+---
+
+## Connect with Me
+
+I'm always open to meaningful conversations, research
+collaborations and internship opportunities in Data Science,
+Machine Learning and Software Development.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhruvipatel265)
 
 ---
 
 <div align="center">
 
-### Let's Connect
-
-I'm always interested in discussing research, technology
-and opportunities to build something meaningful.
-
-[LinkedIn](https://www.linkedin.com/in/dhruvipatel265)
+*Always learning, always curious.*
 
 </div>
+
