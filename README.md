@@ -15,20 +15,41 @@
 
 ## About Me
 
-I'm a postgraduate student interested in understanding how data,
-algorithms and intelligent systems can solve real-world problems.
+I'm an observant and curious individual who values continuous
+learning. I find satisfaction in understanding complex concepts,
+exploring different perspectives and applying what I learn
+through practical projects.
 
-My interests lie at the intersection of machine learning,
-computer vision, applied research and software development.
+My journey began with software development and gradually evolved
+into an interest in machine learning, computer vision and data
+science. From translating hand-drawn sketches into code to
+analysing satellite imagery, each experience has shaped the way
+I approach problems.
 
-- 🎓 Pursuing M.Tech in Computer Science and Engineering (Data Science)
-  at Nirma University.
-- 🎓 B.Tech in Information Technology from Dharmsinh Desai University.
-- 🛰️ Former Research Intern at SAC, ISRO.
-- 📄 Co-authored and presented a research paper at CICON 2026.
-- 🌱 Currently exploring Deep Learning, Graph Neural Networks
-  and Data Science Systems.
-- 🤝 Open to internship opportunities and research collaborations.
+I enjoy the process of learning, experimenting and discovering
+new possibilities through technology.
+
+---
+
+## Journey So Far
+
+- 🎓 Pursuing M.Tech in Computer Science and Engineering
+  (Data Science) at Nirma University.
+- 📄 Co-authored and presented a research paper at CICON 2026,
+  Karnavati University.
+- 🎓 Completed B.Tech in Information Technology from
+  Dharmsinh Desai University.
+- 🛰️ Completed a four-month research internship at
+  Space Applications Centre, ISRO.
+
+---
+
+## Currently Exploring
+
+- Deep Learning and Computer Vision
+- Graph Neural Networks
+- Data Science Systems and Scalable ML Applications
+- Data Structures and Algorithms
 
 ---
 
