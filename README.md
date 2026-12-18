@@ -1,46 +1,152 @@
-# 💫 About Me
-<br>Hey there! I'm Dhruvi Patel, a passionate and curious developer who loves building real-world solutions through code. I’m currently pursuing my degree in **Information Technology** and exploring areas like **Full-Stack Development, Android Apps, Database Systems, and Machine Learning**.<br>
-🌱 **Current Focus:**<br>
-Building meaningful projects in **Java, Android, Spring Boot, and Machine Learning**. I’m also experimenting with frontend tools like **React.js**, and implementing **Object Detection using YOLOv8**.<br>
-🔧 **Tech Stack I Love:**<br>
-Java, Android Studio, Spring Boot, React.js, MySQL, Firebase, SQLite, Git/GitHub, Machine Learning, YOLOv8<br><br>
-💡 I believe in **learning by doing**, and I’m always up for collaborating on exciting **open-source or personal projects**!<br><br>
+<div align="center">
 
-## 🌐 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhruvi-patel-5a6555251) 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dhruviptl265@gmail.com)
+# Hi, I'm Dhruvi Patel 👋
 
-# 💻 Tech Stack
-Explore the technologies I work with for building real-world projects:
+### Data Science • Machine Learning • Computer Vision
 
-### 🖥️ Programming Languages
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+M.Tech CSE (Data Science) at Nirma University  
+Former Research Intern at Space Applications Centre, ISRO
 
-### ⚛️ Frameworks & Libraries
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dot-net&logoColor=white)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Spring](https://img.shields.io/badge/Spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) 
-![Apache Tomcat](https://img.shields.io/badge/Apache%20Tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) 
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhruvipatel265)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhruviptl26)
 
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![SQLite](https://img.shields.io/badge/SQLite-07405E.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+</div>
 
-### 🤖 Machine Learning & AI
-![YOLOv8](https://img.shields.io/badge/YOLOv8-FF4C29?style=for-the-badge&logo=yolov8&logoColor=white) 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) 
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+---
 
-### 🛠️ Tools & Platforms
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android&logoColor=white) 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
-![Jira](https://img.shields.io/badge/Jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) 
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+## About Me
+
+I'm a postgraduate student interested in understanding how data,
+algorithms and intelligent systems can solve real-world problems.
+
+My interests lie at the intersection of machine learning,
+computer vision, applied research and software development.
+
+- 🎓 Pursuing M.Tech in Computer Science and Engineering (Data Science)
+  at Nirma University.
+- 🎓 B.Tech in Information Technology from Dharmsinh Desai University.
+- 🛰️ Former Research Intern at SAC, ISRO.
+- 📄 Co-authored and presented a research paper at CICON 2026.
+- 🌱 Currently exploring Deep Learning, Graph Neural Networks
+  and Data Science Systems.
+- 🤝 Open to internship opportunities and research collaborations.
+
+---
+
+## 🛰️ Research Experience
+
+### Space Applications Centre (SAC), ISRO
+
+**Research Intern | December 2025 – March 2026**
+
+**Sea Surface Current Retrieval from Satellite Imagery**
+
+Worked on estimating ocean surface currents using geostationary
+satellite imagery and computer vision techniques.
+
+- Processed Himawari-8 thermal infrared satellite imagery.
+- Implemented cloud masking and temporal compositing.
+- Applied Farnebäck optical flow for surface current estimation.
+- Validated estimated currents against reference observations.
+
+`Python` `OpenCV` `NumPy` `SciPy` `netCDF4` `Matplotlib`
+
+---
+
+## 🚀 Featured Projects
+
+### 🎨 Draw2Development
+
+An AI-powered application that converts hand-drawn UI sketches
+into front-end code using computer vision and generative AI.
+
+- Integrated YOLOv8 for UI component detection.
+- Developed the backend pipeline for Gemini-based code generation.
+- Achieved 85.22% mAP@0.5 for component detection.
+- Co-authored and presented our research at CICON 2026.
+
+`Python` `YOLOv8` `FastAPI` `Gemini API` `React`
+
+[View Repository](https://github.com/Dhruviptl26/D2D)
+
+---
+
+### ⚡ Enzera
+
+An explainable machine learning system for electricity theft
+detection using customer consumption patterns.
+
+- Analysed electricity consumption data for 42,372 customers.
+- Used XGBoost and SHAP for interpretable predictions.
+- Achieved a ROC-AUC of 0.798.
+- The highest-risk 10% of customers accounted for 43.5% of theft cases.
+
+`Python` `XGBoost` `SHAP` `Streamlit` `FastAPI` `Docker`
+
+[Live Demo](https://enzera.streamlit.app) |
+[View Repository](https://github.com/sshah711/enzera)
+
+---
+
+### 📊 Graph-Based Data Reduction for Text Classification
+
+Explored graph-based sampling techniques to reduce training
+data requirements for sentiment classification.
+
+- Constructed a similarity graph of 20,000 Amazon reviews.
+- Compared graph-based sampling, degree centrality and random sampling.
+- Reduced training data by 50% with a 1.2 percentage-point
+  decrease in accuracy.
+
+`Apache Spark` `PyTorch Geometric` `GCN` `K-Means` `TF-IDF`
+
+---
+
+## 💻 Technical Skills
+
+### Programming Languages
+
+[![Languages](https://skillicons.dev/icons?i=python,cpp,java,js)](https://skillicons.dev)
+
+### Machine Learning & Computer Vision
+
+[![ML](https://skillicons.dev/icons?i=pytorch,sklearn,opencv)](https://skillicons.dev)
+
+### Frameworks & Development
+
+[![Frameworks](https://skillicons.dev/icons?i=fastapi,flask,spring,react)](https://skillicons.dev)
+
+### Databases
+
+[![Databases](https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite)](https://skillicons.dev)
+
+### Tools & Platforms
+
+[![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea)](https://skillicons.dev)
+
+### Data Science Libraries
+
+`NumPy` `Pandas` `SciPy` `Matplotlib` `XGBoost` `SHAP`
+`Statsmodels` `Apache Spark`
+
+---
+
+## 📄 Research & Certifications
+
+- **CICON 2026** — Research Paper Presentation, Karnavati University
+- **AWS Academy** — Machine Learning Foundations
+- **AWS Academy** — Cloud Foundations
+- **Google Cloud & Hack2Skill** — Gen AI Academy
+
+---
+
+<div align="center">
+
+### Let's Connect
+
+I'm always interested in discussing research, technology
+and opportunities to build something meaningful.
+
+[LinkedIn](https://www.linkedin.com/in/dhruvipatel265)
+
+</div>
