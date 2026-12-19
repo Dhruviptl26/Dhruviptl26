@@ -5,6 +5,7 @@
 <b>M.Tech CSE (Data Science)</b> at Nirma University
 <br>
 <b>Former Research Intern</b> at Space Applications Centre, ISRO
+<b>IEEE Published Author</b>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhruvipatel265)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhruviptl26)
@@ -30,13 +31,15 @@ I enjoy the process of learning, experimenting and discovering
 new possibilities through technology.
 
 ---
-
 ## Journey So Far
 
 - 🎓 Pursuing **M.Tech in Computer Science and Engineering (Data Science)** at **Nirma University**.
-- 📄 Co-authored and presented a research paper at **CICON 2026**, Karnavati University.
+- 📚 Working as a **Teaching Assistant** at **Nirma University**.
+- 📄 Co-authored a [**research paper published on IEEE Xplore**](https://doi.org/10.1109/CICON71191.2026.11823056), presented at **CICON 2026**.
 - 🎓 Completed **B.Tech in Information Technology** from **Dharmsinh Desai University**.
 - 🛰️ Completed a four-month research internship at **Space Applications Centre, ISRO**.
+
+---
 
 ---
 
@@ -94,15 +97,15 @@ validation against ISRO reference data.
 
 ---
 
+## Publications & Certifications
 
-## Certifications & Achievements
-
-| Certification / Achievement | Organisation | Year |
+| Publication / Certification | Organisation | Year |
 |:---|:---|:---:|
-| Research Paper Presentation — CICON | Karnavati University | 2026 |
+| [Draw2Development — Research Publication ↗](https://doi.org/10.1109/CICON71191.2026.11823056) | IEEE | 2026 |
 | [Machine Learning Foundations ↗](https://www.credly.com/go/OZGJs0Ok) | AWS Academy | 2025 |
-| Cloud Foundations | AWS Academy | 2025 |
 | Gen AI Academy | Google Cloud & Hack2skill | 2025 |
+
+---
 
 ---
 
