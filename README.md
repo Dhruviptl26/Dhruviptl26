@@ -5,6 +5,7 @@
 <b>M.Tech CSE (Data Science)</b> at Nirma University
 <br>
 <b>Former Research Intern</b> at Space Applications Centre, ISRO
+<br>
 <b>IEEE Published Author</b>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhruvipatel265)
